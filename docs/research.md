@@ -117,3 +117,5 @@ Kim 等在 2026 年发表的研究中比较单 agent 系统与多种协作结构
 6. Squire, L. R., & Zola, S. M. (1996). Structure and Function of Declarative and Nondeclarative Memory Systems. *Proceedings of the National Academy of Sciences, 93*(24), 13515–13522. [DOI](https://doi.org/10.1073/pnas.93.24.13515)
 7. Du, Y., Li, S., Torralba, A., Tenenbaum, J. B., & Mordatch, I. (2023). Improving Factuality and Reasoning in Language Models through Multiagent Debate. *arXiv:2305.14325*. [arXiv](https://arxiv.org/abs/2305.14325)
 8. Kim, Y., Gu, K., Park, C., et al. (2026). Capable Language Models Can Outgrow the Benefits of Collaboration. *Nature Machine Intelligence, 8*, 1157–1172. [DOI](https://doi.org/10.1038/s42256-026-01268-y)
+
+相关文档：[设计概览](overview.md) · [开放设计问题](open-questions.md) · [文档首页](README.md)

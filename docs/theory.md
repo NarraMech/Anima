@@ -88,3 +88,5 @@ H 维度常见分面包括真诚、公平、避免贪婪和谦逊。高 H 的描
 7. Beissner, F., Meissner, K., Bär, K.-J., & Napadow, V. (2013). The autonomic brain: An activation likelihood estimation meta-analysis for central processing of autonomic function. *Journal of Neuroscience, 33*(25), 10503–10511. [DOI](https://doi.org/10.1523/JNEUROSCI.1103-13.2013).
 8. Bernardi, L., Keller, F., Sanders, M., Reddy, P. S., Griffith, B., Meno, F., & Pinsky, M. R. (1989). Respiratory sinus arrhythmia in the denervated human heart. *Journal of Applied Physiology, 67*(4), 1447–1455. [DOI](https://doi.org/10.1152/jappl.1989.67.4.1447).
 9. Felton, M., Mohan, V., & Hundley, V. A. (2026). Acute cardiovascular responses to slow and deep breathing in normotensive men and women. *Experimental Physiology, 111*(5), 2494–2517. [DOI](https://doi.org/10.1113/EP093086).
+
+相关文档：[设计概览](overview.md) · [研究文献分析](research.md) · [文档首页](README.md)
