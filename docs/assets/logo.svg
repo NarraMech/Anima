@@ -1,24 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 260" preserveAspectRatio="xMidYMid meet"
-     role="img" aria-labelledby="anima-title anima-desc">
-  <title id="anima-title">Anima</title>
-  <desc id="anima-desc">浅色底横幅字标：青蓝色的 ANIMA，黑色中英副题。</desc>
-
-  <rect width="512" height="260" fill="#F7F6F2"/>
-
-  <g transform="translate(0,-122)">
-    <text x="256" y="234" text-anchor="middle"
-          font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif"
-          font-size="88" font-weight="300" letter-spacing="18" fill="#0E7490">ANIMA</text>
-
-    <rect x="196" y="262" width="120" height="1" fill="#121212" fill-opacity="0.25"/>
-
-    <text x="256" y="300" text-anchor="middle" textLength="132" lengthAdjust="spacing"
-          font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif"
-          font-size="22" fill="#121212">一息一魂</text>
-
-    <text x="256" y="328" text-anchor="middle" textLength="132" lengthAdjust="spacing"
-          font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif"
-          font-size="10" fill="#121212">ONE BREATH, ONE SOUL</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Anima</title>
+  <desc id="logo-desc">盲区环与 ANIMA 字标：实线环表示被感知的部分，虚线表示未知的部分。</desc>
+  <g fill="none" stroke-linecap="round">
+    <path d="M 83.5 92 A 27 27 0 1 1 83.5 48" stroke="#0891B2" stroke-width="5.5"/>
+    <path d="M 83.5 92 A 27 27 0 0 0 83.5 48" stroke="#0891B2" stroke-width="2.5" opacity="0.5" stroke-dasharray="3 6"/>
+    <circle cx="68" cy="70" r="6" fill="#0891B2"/>
   </g>
+  <text x="124" y="86" font-family="'Segoe UI Semibold', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="600" letter-spacing="7" fill="#121212">ANIMA</text>
 </svg>

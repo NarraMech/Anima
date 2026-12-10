@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Anima</title>
+  <desc id="logo-desc">盲区环与 ANIMA 字标：实线环表示被感知的部分，虚线表示未知的部分。</desc>
+  <g fill="none" stroke-linecap="round">
+    <path d="M 83.5 92 A 27 27 0 1 1 83.5 48" stroke="#22D3EE" stroke-width="4.5"/>
+    <path d="M 83.5 92 A 27 27 0 0 0 83.5 48" stroke="#22D3EE" stroke-width="2.5" opacity="0.3" stroke-dasharray="3 6"/>
+    <circle cx="68" cy="70" r="5" fill="#22D3EE"/>
+  </g>
+  <text x="124" y="86" font-family="'Segoe UI Semibold', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="600" letter-spacing="7" fill="#F7F6F2">ANIMA</text>
+</svg>

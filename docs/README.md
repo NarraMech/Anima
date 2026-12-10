@@ -1,7 +1,10 @@
 # Anima 项目文档
 
 <p align="center">
-  <img src="assets/logo.svg" alt="Anima" width="360">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" alt="Anima" width="300">
+  </picture>
 </p>
 
 Anima 是一个处于概念与架构探索阶段的 AI 角色扮演项目：探索如何通过角色状态、记忆、世界交互与多会话协作，呈现更连续、更具自主性的角色行为。
@@ -22,9 +25,9 @@ Anima 是一个处于概念与架构探索阶段的 AI 角色扮演项目：探�
 
 ## 阅读路径
 
-- **第一次了解项目**：`glossary`（先对齐用词）→ `overview` → `theory` → `research` → `product` → `open-questions`
-- **参与实现**：`overview`（约束）→ `open-questions`（首版阻塞项与暂行默认值）→ `product`（技术栈与分发）→ `style-guide`（写作规范）
-- **只关心产品与合规**：`product` 一篇足够
+- **第一次了解项目**：[术语表](glossary.md)（先对齐用词）→ [设计概览](overview.md) → [理论与生物学基础](theory.md) → [研究文献分析](research.md) → [产品形态与分发](product.md) → [开放设计问题](open-questions.md)
+- **参与实现**：[设计概览](overview.md)（约束）→ [开放设计问题](open-questions.md)（首版阻塞项与暂行默认值）→ [产品形态与分发](product.md)（技术栈与分发）→ [文档写作规范](style-guide.md)（写作规范）
+- **只关心产品与合规**：[产品形态与分发](product.md) 一篇足够
 
 ## 内容约定
 
@@ -40,4 +43,4 @@ Anima 是一个处于概念与架构探索阶段的 AI 角色扮演项目：探�
 
 - 新增、移动或删除文档时，同步更新本页的文档地图。
 - 文档之间使用仓库内相对链接；移动文件后检查链接是否失效。
-- 文档只使用 `docs/assets/logo.svg` 一个图片资源，不引入其他素材。
+- 文档只使用 `docs/assets/` 下的 logo 变体（`logo.svg`、`logo-dark.svg`、`logo-mark-*.svg`、`logo-stacked-*.svg`）与 `social-preview.png`，不引入其他素材。

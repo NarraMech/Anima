@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" role="img" aria-labelledby="stacked-title stacked-desc">
+  <title id="stacked-title">Anima</title>
+  <desc id="stacked-desc">盲区环、ANIMA 字标与“一息一魂”副题的竖版组合。</desc>
+  <g fill="none" stroke-linecap="round">
+    <path d="M 155.5 100.1 A 27 27 0 1 1 155.5 55.9" stroke="#22D3EE" stroke-width="4.5"/>
+    <path d="M 155.5 100.1 A 27 27 0 0 0 155.5 55.9" stroke="#22D3EE" stroke-width="2.5" opacity="0.3" stroke-dasharray="3 6"/>
+    <circle cx="140" cy="78" r="5" fill="#22D3EE"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="140" y="190" font-family="'Segoe UI Semibold', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="6" fill="#F7F6F2">ANIMA</text>
+    <text x="140" y="216" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" letter-spacing="4" fill="#A1A1AA">一息一魂</text>
+  </g>
+</svg>
