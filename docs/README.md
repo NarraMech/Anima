@@ -16,13 +16,14 @@ Anima 是一个处于概念与架构探索阶段的 AI 角色扮演项目：探�
 | [theory.md](theory.md) | 双过程理论、HEXACO、戈夫曼戏剧理论、生理学事实及各自的适用边界 | 关心设计依据的人 |
 | [research.md](research.md) | 记忆与多模型协作的文献分析、四条研究假设、验证设计 | 研究、实验设计 |
 | [product.md](product.md) | 网关协议、三种产品形态、三级分发、合规护栏、技术栈 | 产品、部署、合规 |
-| [open-questions.md](open-questions.md) | 21 个未定问题，含首版阻塞项与暂行默认值 | 参与者、实现者 |
+| [open-questions.md](open-questions.md) | 26 个未定问题，含首版阻塞项 B1–B5 与暂行默认值 | 参与者、实现者 |
+| [style-guide.md](style-guide.md) | 文档写作与排版规范：状态标记、术语、表格、引用 | 贡献者、维护者 |
 | [glossary.md](glossary.md) | 术语表：自造词的含义、边界与常见误解 | 新读者 |
 
 ## 阅读路径
 
 - **第一次了解项目**：`glossary`（先对齐用词）→ `overview` → `theory` → `research` → `product` → `open-questions`
-- **参与实现**：`overview`（约束）→ `open-questions`（首版阻塞项与暂行默认值）→ `product`（技术栈与分发）
+- **参与实现**：`overview`（约束）→ `open-questions`（首版阻塞项与暂行默认值）→ `product`（技术栈与分发）→ `style-guide`（写作规范）
 - **只关心产品与合规**：`product` 一篇足够
 
 ## 内容约定
@@ -39,4 +40,4 @@ Anima 是一个处于概念与架构探索阶段的 AI 角色扮演项目：探�
 
 - 新增、移动或删除文档时，同步更新本页的文档地图。
 - 文档之间使用仓库内相对链接；移动文件后检查链接是否失效。
-- 文档只使用 `docs/assets/logo.svg` 一个图片资源，不引入其它素材。
+- 文档只使用 `docs/assets/logo.svg` 一个图片资源，不引入其他素材。
