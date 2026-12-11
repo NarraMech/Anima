@@ -1,0 +1,28 @@
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.17.7",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["packages/core/src"]
+testpaths = ["packages/core/tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+src = ["packages/core/src", "packages/core/tests"]
+extend-exclude = ["analysis"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["anima"]
+
+[tool.ruff.format]
+quote-style = "double"
